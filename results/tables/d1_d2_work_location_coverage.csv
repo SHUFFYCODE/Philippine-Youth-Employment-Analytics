@@ -1,0 +1,4 @@
+"population","records","note"
+"All D1 youth aged 15-24",7718,"Main descriptive and logistic D1 analyses retain this full population."
+"D1-D2 work-location subset",1879,"Use only for D2-linked supplementary analyses."
+"Employed youth in D1-D2 subset",1879,"Eligible population for a work-hours regression if hours are validated."

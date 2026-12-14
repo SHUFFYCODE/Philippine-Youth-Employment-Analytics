@@ -1,0 +1,24 @@
+"requirement","path","exists"
+"R Markdown report","report.Rmd",TRUE
+"HTML report","report.html",TRUE
+"Shiny dashboard","dashboard/app.R",TRUE
+"PowerPoint presentation","slides/final_presentation.pptx",TRUE
+"Presentation Markdown source","slides/final_presentation.md",TRUE
+"Data inventory","data/data_inventory.csv",TRUE
+"Data dictionary","docs/data_dictionary.csv",TRUE
+"Research framework","docs/research_framework.md",TRUE
+"Analysis plan","docs/analysis_plan.md",TRUE
+"Recommendations and limitations","docs/recommendations_limitations_future_work.txt",TRUE
+"D1-D2 integration script","scripts/04_acquire_join_d2_poverty.R",TRUE
+"D3 time-series script","scripts/06_prepare_d3_timeseries.R",TRUE
+"D4 validation script","scripts/05_prepare_d4_validation.R",TRUE
+"D5 benchmark script","scripts/07_acquire_d5_world_bank_benchmark.R",TRUE
+"Core analytics script","scripts/09_core_analytics.R",TRUE
+"Linear regression and forecast script","scripts/10_linear_and_forecast.R",TRUE
+"ANCOVA script","scripts/11_ancova.R",TRUE
+"Final analytics script","scripts/12_finalize_analytics_outputs.R",TRUE
+"Hypothesis test results","results/tables/hypothesis_tests_five_step.csv",TRUE
+"Logistic regression results","results/tables/logistic_revised_threshold_metrics.csv",TRUE
+"Linear regression results","results/tables/linear_test_metrics.csv",TRUE
+"Forecast accuracy results","results/tables/forecast_model_accuracy.csv",TRUE
+"ANCOVA status results","results/tables/ancova_revised_status.csv",TRUE

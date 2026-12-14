@@ -1,0 +1,12 @@
+INTEGRATED D1-D2 FINDINGS
+
+In December 2025, the weighted youth (ages 15-24) labour-force participation rate was 31.13%, the employment-to-population ratio was 27.31%, and the youth unemployment rate was 12.25%.
+Male youth had a higher labour-force participation rate than female youth (37.33% versus 24.59%), while female youth had a higher unemployment rate (16.73% versus 9.45%).
+The transition-age contrast is pronounced: labour-force participation was 14.11% for ages 15-19 and 50.21% for ages 20-24; unemployment was 8.68% and 13.38%, respectively.
+
+D2 provides earlier education-pipeline context. National JHS net enrolment was 81.41% in SY 2018-2019 and 83.16% in SY 2022-2023. Over the same period, SHS net enrolment rose from 51.24% to 63.85%, narrowing the JHS-SHS gap from 30.17 to 19.31 percentage points.
+In SY 2022-2023, female-minus-male net-enrolment gaps were 6.93 percentage points in JHS and 12.73 percentage points in SHS.
+
+Interpretation for the report: D1 estimates describe the December 2025 youth labour market; D2 describes prior school-enrolment patterns. Together they frame the education-to-work transition, but they do not establish causality and must not be treated as a merged regional or individual-level analysis.
+
+Suggested Figure 4 caption: National net enrolment rates in junior and senior high school, SY 2018-2019 to SY 2022-2023. Values are descriptive context for the December 2025 youth LFS results.

@@ -1,0 +1,2 @@
+"candidate","interaction_p_value","status"
+"Usual hours by work-location poverty context controlling age",0.0201480620810227,"No valid alternate ANCOVA found: work-hours slopes differ by poverty context. Report the failed assumption and do not present ANCOVA adjusted means."

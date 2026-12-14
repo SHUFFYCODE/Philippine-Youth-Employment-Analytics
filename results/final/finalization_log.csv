@@ -1,0 +1,6 @@
+"task","status","details"
+"Package check","PASS","Required packages available."
+"Report inputs","PASS","All 10 required CSV files exist."
+"HTML report","PASS","C:/Users/June/Documents/PC25_Milestone3/report.html"
+"PowerPoint","FAIL","pandoc document conversion failed with error 1"
+"Dashboard syntax","PASS","app.R parsed successfully."

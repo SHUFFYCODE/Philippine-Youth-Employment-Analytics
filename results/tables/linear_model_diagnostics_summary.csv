@@ -1,0 +1,7 @@
+"item","value"
+"Equation","Hours = -27.23 - 0.141 × poverty_incidence_2023_pct + 2.85 × PUFC05_AGE + 1.444 × sexMale + 9.225 × education_groupElementary + 6.543 × education_groupJunior High School + 8.855 × education_groupNo grade completed + 13.176 × education_groupPost-secondary + 5.95 × education_groupSenior High School"
+"Adjusted R-squared","0.168267227012243"
+"Breusch-Pagan p-value","0.120145479738609"
+"Shapiro residual p-value","2.51323474032964e-10"
+"Maximum Cook's distance","0.118489663971407"
+"Cook's threshold 4/n","0.00307929176289453"

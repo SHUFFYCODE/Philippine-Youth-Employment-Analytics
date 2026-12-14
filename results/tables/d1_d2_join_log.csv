@@ -1,0 +1,5 @@
+"step","rows","detail"
+"D1 youth records before location join",7718,"Youth aged 15-24 in December 2025 LFS"
+"After LFS location decode",7718,"2190 records decoded to a province of work"
+"After D2 poverty join",7718,"1879 records matched to the PSA poverty table"
+"Complete D1-D2 analysis cases",1879,"Records with both D1 outcomes and D2 poverty predictors"

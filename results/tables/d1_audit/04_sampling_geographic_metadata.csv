@@ -1,0 +1,9 @@
+"QUEST","Questionnaire","...3","...4","...5","...6"
+,,,,"PUFHHNUM","Household Unique Sequential Number"
+,,"HHMEM","Household Members",,
+,,,,"PUFPWGTPRV","Final Weight Based on Projection"
+,,,,"PUFPSU","Psu Number"
+,,,,"PUFRPL","Replicate"
+,,,,"PUFHHSIZE","Household Size"
+,,,,"PUFC03_REL","C03-Relationship to Household Head"
+,,,,"PUFC11A_PROVMUN","C11 - Location of Work (Province, Municipality)"

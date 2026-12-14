@@ -1,0 +1,2 @@
+"test","statistic","df","p_value","interpretation"
+"Ljung-Box residual test",3.97503948998036,5,0.553015240479639,"No evidence of residual autocorrelation at alpha=.05"

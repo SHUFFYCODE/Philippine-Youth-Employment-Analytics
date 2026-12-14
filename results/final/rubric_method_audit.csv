@@ -1,0 +1,19 @@
+"requirement","code_evidence"
+"Hypothesis tests",TRUE
+"Effect sizes",TRUE
+"Five-step conclusions",TRUE
+"Simple regression",TRUE
+"Multiple regression",TRUE
+"70/30 split",FALSE
+"RMSE",TRUE
+"MAE",TRUE
+"Regression diagnostics",TRUE
+"Logistic regression",TRUE
+"Odds ratios / confidence intervals",TRUE
+"Confusion matrix / classification",TRUE
+"ANCOVA slope homogeneity",TRUE
+"Adjusted means",TRUE
+"Time-series decomposition",TRUE
+"Forecast models",TRUE
+"12-period horizon",TRUE
+"80% / 95% intervals",TRUE

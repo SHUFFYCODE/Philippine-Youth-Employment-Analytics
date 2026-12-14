@@ -1,0 +1,9 @@
+"item","detected"
+"ggplot calls",6
+"geom_bar / geom_col",2
+"geom_histogram",1
+"geom_boxplot",1
+"geom_point",1
+"geom_line",1
+"geom_density",0
+"base R plot / hist / barplot",4
