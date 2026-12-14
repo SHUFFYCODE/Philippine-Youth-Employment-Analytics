@@ -1,0 +1,88 @@
+"poverty_province","province_key","poverty_threshold_2023_php","poverty_incidence_2023_pct"
+"1st District","stdistrict",37711,2.4
+"2nd District","nddistrict",37711,1.5
+"3rd District","rddistrict",37711,2.6
+"4th District","thdistrict",37711,1.5
+"Abra","abra",30759,13.7
+"Apayao","apayao",29884,5.8
+"Benguet","benguet",31243,4
+"Ifugao","ifugao",29994,7.4
+"Kalinga","kalinga",30353,4.3
+"Mt. Province","mtprovince",36120,16.8
+"Ilocos Norte","ilocosnorte",35139,0.5
+"Ilocos Sur","ilocossur",35599,7
+"La Union","launion",33304,8.7
+"Pangasinan","pangasinan",34502,16.1
+"Batanes","batanes",39826,4.4
+"Cagayan","cagayan",30055,8.2
+"Isabela","isabela",34500,11.7
+"Nueva Vizcaya","nuevavizcaya",28778,11.5
+"Quirino","quirino",29189,10.2
+"Aurora","aurora",33172,15.3
+"Bataan","bataan",35822,9
+"Bulacan","bulacan",41511,8.6
+"Nueva Ecija","nuevaecija",36339,10.2
+"Pampanga","pampanga",38459,1.7
+"Tarlac","tarlac",36682,9.9
+"Zambales","zambales",40046,17.1
+"Batangas","batangas",35380,7.6
+"Cavite","cavite",41757,6.7
+"Laguna","laguna",38492,7.9
+"Quezon","quezon",29058,10.2
+"Rizal","rizal",39055,8.5
+"Marinduque","marinduque",30493,13.2
+"Occidental Mindoro","occidentalmindoro",29253,28.1
+"Oriental Mindoro","orientalmindoro",31191,20.6
+"Palawan","palawan",29615,22.4
+"Romblon","romblon",33379,32.3
+"Albay","albay",35164,24.7
+"Camarines Norte","camarinesnorte",33747,24.9
+"Camarines Sur","camarinessur",33911,29.4
+"Catanduanes","catanduanes",31832,30.6
+"Masbate","masbate",28627,19.2
+"Sorsogon","sorsogon",34371,37.9
+"Aklan","aklan",30138,4.6
+"Antique","antique",32905,18.9
+"Capiz","capiz",33241,13.4
+"Guimaras","guimaras",30847,6.5
+"Iloilo","iloilo",33440,15.2
+"Negros Occidental","negrosoccidental",35741,28.2
+"Negros Oriental","negrosoriental",30724,32.1
+"Siquijor","siquijor",31072,5.5
+"Bohol","bohol",30981,19
+"Cebu","cebu",35605,16.9
+"Biliran","biliran",28773,13.1
+"Eastern Samar","easternsamar",32187,33.4
+"Leyte","leyte",33785,27.6
+"Northern Samar","northernsamar",33472,29.2
+"Southern Leyte","southernleyte",31449,11.9
+"Samar","samar",29039,32.3
+"Zamboanga del Norte","zamboangadelnorte",37169,47.6
+"Zamboanga del Sur","zamboangadelsur",32008,26.7
+"Zamboanga Sibugay","zamboangasibugay",26557,24.2
+"Isabela City","isabelacity",29770,16
+"Bukidnon","bukidnon",32992,27
+"Camiguin","camiguin",32275,14.5
+"Lanao del Norte","lanaodelnorte",32899,33.4
+"Misamis Occidental","misamisoccidental",34598,30.2
+"Misamis Oriental","misamisoriental",34368,17.3
+"Davao del Norte","davaodelnorte",31286,11.1
+"Davao del Sur","davaodelsur",31331,12.8
+"Davao Oriental","davaooriental",33617,38.9
+"Davao de Oro","davaodeoro",29573,10.2
+"Davao Occidental","davaooccidental",28905,27.9
+"Cotabato","cotabato",31276,23.9
+"Sarangani","sarangani",27755,30.7
+"South Cotabato","southcotabato",28236,14.1
+"Sultan Kudarat","sultankudarat",29215,34.3
+"Agusan del Norte","agusandelnorte",29266,19.7
+"Agusan del Sur","agusandelsur",29210,32.2
+"Surigao del Norte","surigaodelnorte",29865,10
+"Surigao del Sur","surigaodelsur",28997,16.2
+"Dinagat Islands","dinagatislands",33989,29.4
+"Basilan","basilan",31577,46.2
+"Lanao del Sur","lanaodelsur",33513,17.9
+"Maguindanao","maguindanao",27965,42
+"Sulu","sulu",31380,20.7
+"Tawi-tawi","tawitawi",38572,41.8
+"Cotabato City","cotabatocity",38572,33.3

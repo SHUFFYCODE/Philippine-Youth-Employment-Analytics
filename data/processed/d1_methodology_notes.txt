@@ -1,0 +1,41 @@
+D1 - PHILIPPINE LABOR FORCE SURVEY DATA
+Survey round: December 2025
+
+YOUTH POPULATION
+Target age: 15-24 years
+Clean youth dataset: 7,718 records
+Labor force dataset: 2,513 records
+
+SURVEY WEIGHT
+Variable: PUFPWGTPRV
+Description: Final Weight Based on Projection
+Weights were applied at the individual-record level.
+Household weights were not averaged.
+
+WEIGHTED ESTIMATES
+Youth population: 20,109,796
+Employed youth: 5,492,807
+Unemployed youth: 766,784
+Not in labor force: 13,850,205
+Labor force participation rate: 31.13%
+Employment-to-population ratio: 27.31%
+Unemployment rate: 12.25%
+
+GEOGRAPHIC CLASSIFICATION
+PUFURB2020: 1 = Urban; 2 = Rural.
+PUFC11A_PROVMUN represents work location, not residence.
+
+SURVEY DESIGN LIMITATION
+PUFPSU and PUFRPL were inspected.
+The meaning and appropriate use of PUFRPL remain unresolved.
+The combined PUFRPL-PUFPSU identifier is not yet
+confirmed as the official PSU identifier.
+No design-based standard errors or confidence intervals
+have been calculated.
+
+INTERPRETATION
+Weighted results are preliminary point estimates.
+They should not be presented as fully design-adjusted
+estimates until the survey design specification is verified.
+
+END OF D1 METHODOLOGY NOTES
